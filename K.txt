@@ -10,7 +10,7 @@
         "Expires": "unlimited"
     }, 
     {
-        "Key": "VULNSEC-WILDCARD-KEY",
+        "Key": "GZxKenzu",
         "HWID": "*",
         "Expires": "unlimited"
     }, 
